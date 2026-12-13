@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Capital Markets OMS API Regression Suite">
+    <test name="Order Lifecycle, Derivatives, Order Book, Data-Driven, Boundary &amp; Negative API Tests">
+        <classes>
+            <class name="unitTests.EquityOrderLifecycleTest"/>
+            <class name="unitTests.DerivativeOrderLifecycleTest"/>
+            <class name="unitTests.OrderBookApiTest"/>
+            <class name="unitTests.DataDrivenOrderApiTest"/>
+            <class name="unitTests.OrderBoundaryDataTest"/>
+            <class name="unitTests.OrderNegativeApiTest"/>
+            <class name="unitTests.OrderSerializationTest"/>
+        </classes>
+    </test>
+</suite>

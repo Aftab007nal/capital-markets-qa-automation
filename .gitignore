@@ -1,0 +1,14 @@
+# Maven build output
+target/
+
+# Allure report output & CLI cache
+.allure/
+allure-results/
+allure-report/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
